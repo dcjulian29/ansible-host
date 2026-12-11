@@ -43,7 +43,6 @@ import (
 	"os"
 
 	"github.com/dcjulian29/ansible-host/cmd/create"
-	"github.com/dcjulian29/ansible-host/cmd/decommission"
 	"github.com/dcjulian29/ansible-host/cmd/execute"
 	"github.com/dcjulian29/ansible-host/cmd/fact"
 	"github.com/dcjulian29/ansible-host/cmd/inventory"
@@ -122,7 +121,6 @@ func Execute() {
 // configured [cobra.Command].
 func init() {
 	rootCmd.AddCommand(create.NewCommand())
-	rootCmd.AddCommand(decommission.NewCommand())
 	rootCmd.AddCommand(execute.NewCommand())
 	rootCmd.AddCommand(fact.NewCommand())
 	rootCmd.AddCommand(inventory.NewCommand())
